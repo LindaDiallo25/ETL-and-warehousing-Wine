@@ -1,0 +1,51 @@
+product_id,product_name,category,year,unit_price,stock_quantity,bottle_size_l,sales_channel
+1000,Prosecco 2024 – Édition Limitée,Effervescent,2024,15.0,151,0.5,Boutique Paris
+1001,Armagnac 2015 – Vieilles Vignes,Spiritueux,2015,54.53,120,0.375,E-com
+1002,Armagnac 2015 – Grande Cuvée,Spiritueux,2015,26.77,64,0.375,E-com
+1003,Cabernet Sauvignon 2010 – Tradition,Rouge,2010,18.84,89,1.5,Boutique Paris
+1004,Rhum 2019 – Vieilles Vignes,Spiritueux,2019,25.1,127,1.0,Boutique Lyon
+1005,Prosecco 2012 – Édition Limitée,Effervescent,2012,27.95,83,0.5,Boutique Lyon
+1006,Merlot 2013 – Prestige,Rouge,2013,9.53,161,1.0,E-com
+1007,Merlot 2016 – Tradition,Rouge,2016,19.59,107,1.0,Boutique Bordeaux
+1008,Champagne 2016 – Prestige,Effervescent,2016,31.27,71,0.375,Boutique Lyon
+1009,Grenache Rosé 2013 – Grande Cuvée,Rosé,2013,15.74,157,0.375,E-com
+1010,Crémant 2016 – Tradition,Effervescent,2016,24.46,121,0.5,Boutique Bordeaux
+1011,Champagne 2023 – Grande Cuvée,Effervescent,2023,30.28,121,1.5,Boutique Lyon
+1012,Cabernet Sauvignon 2022 – Tradition,Rouge,2022,25.33,116,1.5,E-com
+1013,Cabernet Sauvignon 2024 – Tradition,Rouge,2024,17.52,165,0.75,Boutique Lyon
+1014,Champagne 2012 – Réserve,Effervescent,2012,33.28,172,0.375,Boutique Lyon
+1015,Cinsault Rosé 2014 – Grande Cuvée,Rosé,2014,16.0,99,1.5,Boutique Paris
+1016,Champagne 2014 – Vieilles Vignes,Effervescent,2014,27.58,128,1.5,Boutique Paris
+1017,Sauvignon Blanc 2016 – Vieilles Vignes,Blanc,2016,13.28,91,1.0,E-com
+1018,Champagne 2013 – Réserve,Effervescent,2013,52.4,147,0.5,Boutique Bordeaux
+1019,Syrah Rosé 2025 – Édition Limitée,Rosé,2025,11.4,138,0.375,Boutique Paris
+1020,Viognier 2012 – Prestige,Blanc,2012,13.1,202,0.5,E-com
+1021,Pinot Noir 2024 – Grande Cuvée,Rouge,2024,18.01,114,0.75,Boutique Lyon
+1022,Rhum 2021 – Réserve,Spiritueux,2021,54.53,157,0.75,Boutique Paris
+1023,Whisky 2025 – Réserve,Spiritueux,2025,62.73,102,0.375,E-com
+1024,Whisky 2012 – Grande Cuvée,Spiritueux,2012,43.55,55,0.375,E-com
+1025,Prosecco 2011 – Sélection,Effervescent,2011,41.91,85,0.5,Boutique Lyon
+1026,Grenache Rosé 2025 – Vieilles Vignes,Rosé,2025,17.92,64,1.0,E-com
+1027,Prosecco 2022 – Réserve,Effervescent,2022,28.97,125,0.375,E-com
+1028,Merlot 2023 – Sélection,Rouge,2023,0.0,82,1.5,Boutique Bordeaux
+1029,Crémant 2012 – Édition Limitée,Effervescent,2012,19.25,101,0.75,UNKNOWN_CHANNEL
+1030,Champagne 2013 – Tradition,Effervescent,2013,17.58,108,1.0,Boutique Lyon
+1031,Pinot Noir 2014 – Sélection,Rouge,2014,16.41,90,0.5,Boutique Lyon
+1032,Crémant 2020 – Tradition,Effervescent,2020,24.35,131,-1.0,Boutique Paris
+1033,Viognier 2020 – Tradition,Blanc,2020,15.6,129,0.75,E-com
+1034,Pinot Noir 2015 – Édition Limitée,Rouge,2015,22.63,151,0.5,Boutique Bordeaux
+1035,Prosecco 2025 – Prestige,Effervescent,2025,23.29,77,1.5,UNKNOWN_CHANNEL
+1036,Grenache Rosé 2011 – Édition Limitée,Rosé,2011,11.13,168,0.75,Boutique Lyon
+1037,Cinsault Rosé 2010 – Édition Limitée,Rosé,2010,9.68,91,0.5,E-com
+1038,Grenache Rosé 2014 – Édition Limitée,Rosé,2014,15.0,84,0.375,Boutique Bordeaux
+1039,Malbec 2021 – Vieilles Vignes,Rouge,2021,25.92,116,0.5,Boutique Bordeaux
+1040,Grenache Rosé 2010 – Vieilles Vignes,Rosé,2010,12.14,65,0.375,Boutique Paris
+1041,Riesling 2021 – Édition Limitée,Blanc,2021,7.5,89,1.5,Boutique Paris
+1042,Prosecco 2012 – Tradition,Effervescent,2012,15.0,160,1.0,Boutique Paris
+1043,Crémant 2010 – Tradition,Effervescent,2010,21.65,152,1.5,Boutique Lyon
+1044,Crémant 2016 – Vieilles Vignes,Effervescent,2016,44.67,159,0.375,Boutique Paris
+1045,Viognier 2019 – Réserve,Blanc,2019,7.5,98,0.75,Boutique Lyon
+1046,Pinot Noir 2012 – Prestige,Rouge,2012,22.81,119,1.0,Boutique Lyon
+1047,Champagne 2012 – Tradition,Effervescent,2012,27.83,115,1.5,Boutique Lyon
+1048,Viognier 2024 – Tradition,Blanc,2024,19.94,96,0.375,Boutique Paris
+1049,Prosecco 2019 – Prestige,Effervescent,2019,0.0,83,0.5,Boutique Lyon

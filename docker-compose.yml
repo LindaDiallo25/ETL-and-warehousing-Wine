@@ -1,0 +1,135 @@
+services:
+  redpanda:
+    image: docker.redpanda.com/redpandadata/redpanda:latest
+    container_name: redpanda
+    command:
+      - redpanda start
+      - --overprovisioned
+      - --smp 1
+      - --memory 1G
+      - --reserve-memory 0M
+      - --node-id 0
+      - --check=false
+      - --kafka-addr internal://0.0.0.0:9092,external://0.0.0.0:19092
+      - --advertise-kafka-addr internal://redpanda:9092,external://localhost:19092
+      - --pandaproxy-addr internal://0.0.0.0:8082,external://localhost:18082
+      - --advertise-pandaproxy-addr internal://redpanda:8082,external://localhost:18082
+    ports:
+      - "9092:9092"
+      - "19092:19092"
+      - "9644:9644"
+      - "18082:18082"
+    networks:
+      - pipeline-net
+    healthcheck:
+      test: ["CMD-SHELL", "rpk cluster info --brokers=redpanda:9092 || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  console:
+    image: docker.redpanda.com/redpandadata/console:latest
+    container_name: redpanda-console
+    environment:
+      KAFKA_BROKERS: redpanda:9092
+    ports:
+      - "8080:8080"
+    depends_on:
+      - redpanda
+    networks:
+      - pipeline-net
+
+  app-base:
+    build: .
+    image: wine-retail-etl:latest
+    container_name: app-base
+    command: ["bash"]
+    volumes:
+      - ./:/app
+    environment:
+      PYTHONPATH: /app
+    depends_on:
+      - redpanda
+    networks:
+      - pipeline-net
+
+  producer:
+    image: wine-retail-etl:latest
+    container_name: producer
+    environment:
+      PYTHONPATH: /app
+      KAFKA_BOOTSTRAP_HOST: redpanda
+      KAFKA_BOOTSTRAP_PORT: 9092
+      KAFKA_TOPIC_NAME: ${KAFKA_TOPIC_NAME}
+      SALES_CSV: /app/data/ventes_totales.csv
+    command: ["python", "-u", "python/producer_order_status.py"]
+    volumes:
+      - ./:/app
+    depends_on:
+      redpanda:
+        condition: service_healthy
+      app-base:                                   
+        condition: service_completed_successfully # (Attend la fin du build)
+    networks:
+      - pipeline-net
+
+  consumer:
+    image: wine-retail-etl:latest
+    container_name: consumer
+    environment:
+      PYTHONPATH: /app
+      KAFKA_BOOTSTRAP: redpanda:9092
+      KAFKA_TOPIC_NAME: ${KAFKA_TOPIC_NAME}
+      SNOWFLAKE_USER: ${SNOWFLAKE_USER}
+      SNOWFLAKE_PASSWORD: ${SNOWFLAKE_PASSWORD}
+      SNOWFLAKE_ACCOUNT: ${SNOWFLAKE_ACCOUNT}
+      SNOWFLAKE_ROLE: ${SNOWFLAKE_ROLE}
+      SNOWFLAKE_WAREHOUSE: ${SNOWFLAKE_WAREHOUSE}
+      SNOWFLAKE_DATABASE: ${SNOWFLAKE_DATABASE}
+      SNOWFLAKE_SCHEMA: ${SNOWFLAKE_SCHEMA}
+      SNOWFLAKE_RAW_SCHEMA: ${SNOWFLAKE_RAW_SCHEMA:-RAW}
+      SNOWFLAKE_DWH_SCHEMA: ${SNOWFLAKE_DWH_SCHEMA:-DWH}
+    command: ["python", "-u", "python/consumer_to_snowflake.py"]
+    volumes:
+      - ./:/app
+    depends_on:
+      redpanda:
+        condition: service_healthy
+      app-base:                                   
+        condition: service_completed_successfully # AJOUT (Attend la fin du build)
+    networks:
+      - pipeline-net
+
+  airflow:
+    image: apache/airflow:2.8.4-python3.11
+    container_name: airflow
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/airflow.db
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+      PYTHONPATH: /app
+      SNOWFLAKE_USER: ${SNOWFLAKE_USER}
+      SNOWFLAKE_PASSWORD: ${SNOWFLAKE_PASSWORD}
+      SNOWFLAKE_ACCOUNT: ${SNOWFLAKE_ACCOUNT}
+      SNOWFLAKE_ROLE: ${SNOWFLAKE_ROLE}
+      SNOWFLAKE_WAREHOUSE: ${SNOWFLAKE_WAREHOUSE}
+      SNOWFLAKE_DATABASE: ${SNOWFLAKE_DATABASE}
+      SNOWFLAKE_SCHEMA: ${SNOWFLAKE_SCHEMA}
+      DB_PATH: /app/data/wine_retail.db
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./:/app
+    ports:
+      - "8081:8080"
+    command: >
+      bash -c "pip install --quiet snowflake-connector-python pandas python-dotenv snowflake-sqlalchemy sqlalchemy kafka-python &&
+               airflow db init &&
+               airflow users create --username admin --password admin --firstname Admin --lastname User --role Admin --email admin@example.com || true &&
+               airflow webserver & airflow scheduler"
+    networks:
+      - pipeline-net
+
+networks:
+  pipeline-net:
+    driver: bridge

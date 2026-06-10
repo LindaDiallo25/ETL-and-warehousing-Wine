@@ -1,0 +1,31 @@
+pipeline:
+  name: wine_retail_etl
+  owner: wine_retail
+
+batch:
+  schedule: "@daily"
+  source: sqlite
+  target_table: Orders
+  retries: 2
+  retry_delay_minutes: 5
+
+streaming:
+  topic: orders_status_events
+  batch_size: 200
+  batch_seconds: 10
+  monitor_schedule: "*/15 * * * *"
+  freshness_threshold_minutes: 60
+
+snowflake:
+  layers:
+    - RAW
+    - STAGING
+    - DWH
+
+data_quality:
+  checks:
+    - orders_not_null_id
+    - orders_positive_quantity
+    - orders_unique_id
+    - dwh_no_duplicate_orders
+    - streaming_freshness

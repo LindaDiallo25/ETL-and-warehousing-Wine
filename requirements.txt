@@ -1,0 +1,25 @@
+# Core ETL
+pandas>=2.0
+python-dotenv>=1.0
+snowflake-connector-python[pandas]>=3.0
+snowflake-sqlalchemy>=1.5
+sqlalchemy>=2.0
+
+# Streaming
+kafka-python>=2.0
+
+# Data generation
+faker>=20.0
+
+# Orchestration (local Airflow)
+apache-airflow>=2.8
+
+# Transformations
+dbt-snowflake>=1.7
+
+# Dashboard & monitoring
+streamlit>=1.30
+plotly>=5.0
+
+# Testing
+pytest>=8.0

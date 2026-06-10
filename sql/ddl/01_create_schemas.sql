@@ -1,0 +1,4 @@
+-- Create layered schemas for the wine retail warehouse
+CREATE SCHEMA IF NOT EXISTS RAW;
+CREATE SCHEMA IF NOT EXISTS DWH;
+CREATE SCHEMA IF NOT EXISTS STAGING;

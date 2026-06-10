@@ -1,0 +1,10 @@
+-- STAGING layer: batch orders from SQLite
+CREATE TABLE IF NOT EXISTS STAGING.ORDERS (
+    ID           NUMBER,
+    PRODUCT_ID   NUMBER,
+    CUSTOMER_ID  NUMBER,
+    QUANTITY     NUMBER,
+    UNIT_PRICE   FLOAT,
+    DISCOUNT     FLOAT,
+    SOLD_AT      TIMESTAMP_NTZ
+);

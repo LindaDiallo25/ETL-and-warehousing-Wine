@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+*.db
+logs/
+airflow_logs/
+sql/dbt/target/
+sql/dbt/dbt_packages/
+.DS_Store

@@ -1,0 +1,122 @@
+customer_id,name,email,city,channel
+1,Suzanne Sauvage,julienblanchet@example.com,Lemoine-sur-Gauthier,boutique
+2,Madeleine Blanchard,tanguysuzanne@example.net,Sainte Catherine,boutique
+3,Constance Ferrand de Evrard,lopezauguste@example.org,Brunel,boutique
+4,Nicolas Millet,mmaury@example.net,Riou,en ligne
+5,Paul Thomas de Albert,anouk81@example.net,Gomes,en ligne
+6,Pierre Hervé-Martinez,thibaultpauline@example.org,Nicolas-la-Forêt,boutique
+7,Antoinette Durand,benoitmarc@example.org,Malletnec,en ligne
+8,Arnaude Moreno,reneeparent@example.com,Fernandez,en ligne
+9,Jacques Garcia du Thierry,lucaspaul@example.net,Saint Charlesdan,boutique
+10,Dorothée Normand,carolinegregoire@example.org,Humbert,boutique
+11,Céline Delaunay,alecomte@example.com,Bailly-sur-Lefebvre,en ligne
+12,Éric du Marion,dupontwilliam@example.org,PoirierVille,en ligne
+13,Margot Collet du Legrand,robinmarc@example.net,Garcia,en ligne
+14,Michèle Guichard du Rodriguez,ibruneau@example.com,Techer,boutique
+15,Honoré Dumas,moniqueaubert@example.org,Pierrenec,boutique
+16,Audrey De Oliveira,duvalfranck@example.org,Adam-sur-Mer,en ligne
+17,Joséphine De Oliveira,hcousin@example.org,Saint Micheldan,en ligne
+18,Arnaude Guyot-Lecomte,oceanedurand@example.org,Bouchet,en ligne
+19,Jeanne Lopez,schmittroland@example.com,Masse-les-Bains,en ligne
+20,Jules Dos Santos,qremy@example.net,Mary-les-Bains,en ligne
+21,Alexandria-Agnès Ollivier,martine40@example.org,Bousquet-sur-Sanchez,en ligne
+22,Antoinette Foucher,timothee21@example.org,Morvanboeuf,en ligne
+23,Christophe Leblanc,emile71@example.com,Sainte Henriette,en ligne
+24,Thierry Dupré,lgillet@example.org,Guérin-sur-Faure,boutique
+25,Timothée Ferreira,arnaude56@example.net,Albert-sur-Besnard,boutique
+26,Aurélie Paul,ruizjosephine@example.org,Simon-sur-Mer,boutique
+27,Paul Valette,aadam@example.com,Meunier,en ligne
+28,Émilie Paul de la Chrétien,margaux77@example.org,Lebon,en ligne
+29,Eugène-Timothée Perret,marceljacob@example.org,Prévost-sur-Lacroix,boutique
+30,Daniel Mahe,virginie01@example.com,Marie,boutique
+31,Sylvie Paris,veroniquepasquier@example.com,Teixeiraboeuf,en ligne
+32,Stéphanie Lebrun de David,julie04@example.net,Ruiz,en ligne
+33,Agnès-Christiane Lebon,baubert@example.com,Merle,boutique
+34,André Lombard,cohenfranck@example.net,Bègueboeuf,boutique
+35,Zacharie Philippe,valentineollivier@example.com,Delannoy,boutique
+36,Noël Joubert,colinmaurice@example.com,Gimenez,en ligne
+37,Camille de la Carlier,emmanuelbouchet@example.net,Dumontdan,boutique
+38,Élodie Toussaint,malletemmanuelle@example.net,Le Goffdan,boutique
+39,Emmanuelle Perrin,benoitpatrick@example.com,Sainte Éliseboeuf,en ligne
+40,Alain-Jérôme Bodin,morelbrigitte@example.com,De Oliveira-la-Forêt,boutique
+41,Alix Carpentier,gilbertsusanne@example.org,Rossi,en ligne
+42,Christine Lelièvre,dianeramos@example.net,TeixeiraBourg,en ligne
+43,Matthieu Laine-Vaillant,veronique82@example.net,Vaillant-la-Forêt,en ligne
+44,Xavier Weber de la Bailly,emiliehardy@example.com,Mahe-sur-Bourgeois,boutique
+45,Céline Gaudin,texieralexandria@example.org,Bertrandnec,en ligne
+46,Chantal Marin-Morin,christophetanguy@example.com,Antoine-la-Forêt,boutique
+47,Noël Teixeira-Rodriguez,bernadette78@example.com,Saint AstridVille,boutique
+48,Christophe-Alain Da Silva,honoredumas@example.org,Lebrun,en ligne
+49,Jacqueline Legendre,fduval@example.net,Rivière-sur-Gros,en ligne
+50,Jeannine Wagner de la Boutin,ysimon@example.net,Laporte-les-Bains,en ligne
+51,Emmanuelle Lefort-Joubert,eleonorefabre@example.net,Coste-sur-Dufour,en ligne
+52,Thomas Perrot-Arnaud,josette53@example.org,Pereira,en ligne
+53,Georges Payet,poirieramelie@example.org,De Oliveira-les-Bains,en ligne
+54,Luc de Pereira,helenenormand@example.com,Ferreira,boutique
+55,Marianne de la Guérin,bgautier@example.org,Bonneaudan,boutique
+56,Étienne Gonzalez,martinsjerome@example.org,Maillet,boutique
+57,Stéphane Bonnet,maggiepinto@example.org,Sainte Anaïsdan,boutique
+58,Marthe Perret,josephinebesson@example.org,Saint Jules,en ligne
+59,Susanne Alves,anne39@example.org,Saint TristanBourg,en ligne
+60,Élisabeth Bodin,susan44@example.org,Lebon,boutique
+61,Jacques Tanguy,pauline62@example.com,Mace,boutique
+62,Auguste Leblanc,charlotte10@example.com,Girard-sur-Grondin,en ligne
+63,Xavier-Henri Marques,margauxlebon@example.net,Rossi,boutique
+64,Léon Buisson,nclerc@example.net,Sainte HortenseVille,boutique
+65,Thibault Nicolas,pierrehebert@example.com,Girard-sur-Mer,en ligne
+66,Adrienne Perrin,philippe45@example.net,Grégoirenec,boutique
+67,Capucine du Imbert,diasjeannine@example.net,Sainte Hugues,en ligne
+68,Sylvie Roy,nallard@example.net,Sainte Clémence,en ligne
+69,Lorraine Laine,tjoseph@example.com,Renaultdan,en ligne
+70,Roger-Guy Dupré,andre03@example.net,Saint Anouk,en ligne
+71,Anastasie Gomes,lgirard@example.net,Legrand,en ligne
+72,Marcel Fouquet-Martel,olivie30@example.net,Sainte Guy-sur-Mer,en ligne
+73,Céline Girard du Pineau,martinsbernard@example.com,MeyerBourg,boutique
+74,Simone Joly,mpineau@example.com,Normand-sur-Humbert,boutique
+75,Christine Charpentier,olivierleduc@example.org,Ruizboeuf,en ligne
+76,Grégoire-Thibault Pottier,lucelopes@example.org,Menard,en ligne
+77,Élodie de Techer,petitrichard@example.com,MichelVille,boutique
+78,Frédéric Allard,david12@example.net,Lefort,en ligne
+79,Valérie Voisin,marc55@example.com,Sanchez,en ligne
+80,Maurice Ferrand,capucinelamy@example.net,Perrier,boutique
+81,Julien Brunet,stephane82@example.com,Blin,boutique
+82,Nicolas Breton,devauxemile@example.com,Duhamel-sur-Vallée,en ligne
+83,Lucy Diallo,sanchezthierry@example.org,Faure-sur-Lemonnier,boutique
+84,Paul Pages Le Carre,matthieupelletier@example.net,Poulain,boutique
+85,Isaac Lacombe,mcolas@example.net,Navarro,en ligne
+86,Manon du Prévost,andreechauveau@example.net,Clément,en ligne
+87,Mathilde Laurent,margaret69@example.com,Rousset,boutique
+88,Michèle-Nath Gimenez,virginiemaury@example.net,Schmitt,boutique
+89,Michel Carre,louisdiane@example.org,Leroux-la-Forêt,en ligne
+90,Victor Briand,blinemilie@example.com,Clémentboeuf,en ligne
+91,Guillaume Gallet,bouvieremile@example.org,Pereira,en ligne
+92,Jacqueline Mendès,claudinesalmon@example.net,Salmon,boutique
+93,Nathalie Marty,susan52@example.com,TanguyBourg,en ligne
+94,Amélie Bouchet Le Bernard,dblanc@example.net,Sainte Mathilde,en ligne
+95,Bertrand De Oliveira,prodrigues@example.net,Bousquet,en ligne
+96,Danielle Lebrun,amelielamy@example.net,Paris,en ligne
+97,Noël Le Gall,baillymadeleine@example.org,Bonnet,boutique
+98,Agnès Mary,uda-silva@example.org,Gonzalez,boutique
+99,Gabrielle Pruvost,josephinewagner@example.com,Grégoire-sur-Hubert,en ligne
+100,Éléonore Guyot,wgiraud@example.com,Diasdan,boutique
+101,Hugues du Leclercq,ndelattre@example.org,Rocher,en ligne
+102,Henriette Vidal,ydelattre@example.net,Hoareau,boutique
+103,Lucy Bonnin,wde-oliveira@example.net,Étienne,boutique
+104,Rémy De Sousa-Michel,pvalentin@example.net,Bigot-la-Forêt,boutique
+105,Victor Mace,alfred78@example.com,Nguyen,en ligne
+106,Arthur Hernandez,josephineleger@example.com,Hernandez,boutique
+107,Maggie Delaunay,chantaljacob@example.com,Sainte Jérôme,en ligne
+108,Roland Perrin-Marques,lorraineferrand@example.org,Paul,en ligne
+109,Eugène Merle de Tanguy,danielolivie@example.net,Potier,boutique
+110,Zacharie Maillot du Bonnet,honoredupont@example.com,Coulon,en ligne
+111,Jacqueline-Danielle Vidal,eleonorecarpentier@example.org,Garcia-sur-Mer,en ligne
+112,Lucy Petit de Gallet,christineguillet@example.org,Cordier,boutique
+113,Pauline-Arnaude Sauvage,gomespatricia@example.net,Mahe,en ligne
+114,Roger Paul,antoinebrigitte@example.org,Marchal-les-Bains,en ligne
+115,Éric Gaillard-Lacroix,jleroux@example.com,Sainte Adèledan,en ligne
+116,Honoré Perrin,theodore04@example.com,Sainte Danielle,en ligne
+117,Marianne Colas de la Guillon,lacroixgenevieve@example.org,CarreBourg,boutique
+118,Éric Rousset du Nicolas,gilbertlouise@example.org,Fleury,boutique
+119,Jeanne de la Bousquet,urobin@example.org,Deschamps,en ligne
+120,Michelle Rousset,franckmunoz@example.net,Ribeiro,en ligne
+121,Guy Renault,martin38@example.net,Sainte Marc-sur-Mer,boutique
