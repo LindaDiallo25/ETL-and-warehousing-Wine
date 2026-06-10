@@ -54,7 +54,8 @@ services:
       - pipeline-net
 
   producer:
-    image: wine-retail-etl:latest
+    build: 
+      context: .
     container_name: producer
     environment:
       PYTHONPATH: /app
@@ -74,7 +75,8 @@ services:
       - pipeline-net
 
   consumer:
-    image: wine-retail-etl:latest
+    build: 
+      context: .
     container_name: consumer
     environment:
       PYTHONPATH: /app
