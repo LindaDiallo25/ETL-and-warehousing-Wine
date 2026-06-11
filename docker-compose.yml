@@ -107,7 +107,7 @@ services:
     container_name: airflow
     environment:
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
-      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/airflow.db
       AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
       PYTHONPATH: /app
@@ -124,11 +124,7 @@ services:
       - ./:/app
     ports:
       - "8081:8080"
-    command: >
-      bash -c "pip install --quiet snowflake-connector-python pandas python-dotenv snowflake-sqlalchemy sqlalchemy kafka-python &&
-               airflow db init &&
-               airflow users create --username admin --password admin --firstname Admin --lastname User --role Admin --email admin@example.com || true &&
-               airflow webserver & airflow scheduler"
+    command: tail -f /dev/null
     networks:
       - pipeline-net
 
