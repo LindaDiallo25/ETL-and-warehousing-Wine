@@ -24,7 +24,6 @@ flowchart LR
 
     subgraph Snowflake
         RAW["RAW"]
-        STG["STAGING"]
         DWH["DWH"]
     end
 
@@ -34,9 +33,8 @@ flowchart LR
     end
 
     CSV --> PROD --> KAFKA --> CONS --> RAW --> DWH
-    SQLITE --> AF --> STG
+    SQLITE --> AF --> RAW
     AF --> DQ
-    STG --> DWH
     CSV --> DASH
 
 ```
