@@ -6,41 +6,31 @@ End-to-end data engineering project for a fictional wine retailer — batch ETL,
 
 ---
 
-## Deliverables Checklist
-
-| # | Deliverable | Location |
-|---|-------------|----------|
-| 1 | Pipeline plan (slides + diagrams) | [`docs/pipeline_plan.md`](docs/pipeline_plan.md) |
-| 2 | Pipeline code (GitHub repo) | This repository (`/dags`, `/sql`, `/python`, `/tests`) |
-| 3 | Demo video (3–5 min screencast) | Script: [`docs/demo_video_script.md`](docs/demo_video_script.md) |
-
----
-
 ## Architecture
 
 ```mermaid
 flowchart LR
     subgraph Ingestion
-        CSV[data/*.csv]
-        SQLITE[(SQLite)]
-        PROD[producer_order_status.py]
-        KAFKA[Redpanda]
-        CONS[consumer_to_snowflake.py]
+        CSV["data/*.csv"]
+        SQLITE[("(SQLite)")]
+        PROD["producer_order_status.py"]
+        KAFKA["Redpanda"]
+        CONS["consumer_to_snowflake.py"]
     end
 
     subgraph Orchestration
-        AF[Airflow DAGs]
+        AF["Airflow DAGs"]
     end
 
     subgraph Snowflake
-        RAW[RAW]
-        STG[STAGING]
-        DWH[DWH]
+        RAW["RAW"]
+        STG["STAGING"]
+        DWH["DWH"]
     end
 
     subgraph Monitor
-        DQ[data_quality.py]
-        DASH[wine_dashboard.py]
+        DQ["data_quality.py"]
+        DASH["wine_dashboard.py"]
     end
 
     CSV --> PROD --> KAFKA --> CONS --> RAW --> DWH
@@ -48,6 +38,7 @@ flowchart LR
     AF --> DQ
     STG --> DWH
     CSV --> DASH
+
 ```
 
 ---
